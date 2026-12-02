@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-11-30T19:37:55+00:00",
+  "generated_at": "2026-12-02T03:19:55+00:00",
   "status": "ok",
   "sources": {
     "omie_spot": {
       "label": "OMIE day-ahead price",
       "first": "2018-01-01",
-      "last": "2026-12-01",
-      "n_obs": 3253,
+      "last": "2026-12-02",
+      "n_obs": 3254,
       "gaps": [],
-      "last_date": "2026-12-01",
-      "age_days": -1,
+      "last_date": "2026-12-02",
+      "age_days": 0,
       "status": "ok"
     },
     "ttf_gas": {
       "label": "TTF gas futures (Yahoo)",
       "first": "2018-01-02",
-      "last": "2026-12-01",
-      "n_obs": 3252,
+      "last": "2026-12-02",
+      "n_obs": 3253,
       "gaps": [],
-      "last_date": "2026-12-01",
-      "age_days": -1,
+      "last_date": "2026-12-02",
+      "age_days": 0,
       "status": "ok"
     },
     "omip_futures": {
       "label": "OMIP monthly futures",
       "first": "2018-01-01",
-      "last": "2026-11-30",
-      "n_obs": 2330,
+      "last": "2026-12-02",
+      "n_obs": 2332,
       "gaps": [],
-      "last_date": "2026-11-30",
+      "last_date": "2026-12-02",
       "age_days": 0,
       "status": "ok"
     },
     "sesi_index": {
       "label": "SESI computed index",
       "first": "2019-01-29",
-      "last": "2026-12-01",
-      "n_obs": 2860,
+      "last": "2026-12-02",
+      "n_obs": 2861,
       "gaps": [],
-      "last_date": "2026-12-01",
-      "age_days": -1,
+      "last_date": "2026-12-02",
+      "age_days": 0,
       "status": "ok"
     }
   },
