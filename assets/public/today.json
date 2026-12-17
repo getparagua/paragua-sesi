@@ -1,93 +1,93 @@
 {
-  "date": "2026-12-17",
-  "SESI": 78.9,
-  "SESI_structural": 92.5,
-  "score": 78.9,
-  "structural": 92.5,
-  "market": 92.2,
-  "omie_price": 198.81,
-  "omie_vs_30d": 8.21,
-  "omie_vs_30d_zscore": 0.28,
-  "omie_vs_30d_context": "within normal range",
-  "bucket": "elevated",
+  "date": "2026-12-18",
+  "SESI": 80.4,
+  "SESI_structural": 92.8,
+  "score": 80.4,
+  "structural": 92.8,
+  "market": 91.6,
+  "omie_price": 173.67,
+  "omie_vs_30d": -20.98,
+  "omie_vs_30d_zscore": -0.78,
+  "omie_vs_30d_context": "slightly outside normal",
+  "bucket": "stressed",
   "structural_bucket": "very tight",
-  "regime": "ELEVATED",
-  "regime_vivid": "WARM",
-  "regime_emoji": "\ud83c\udf21\ufe0f",
+  "regime": "STRESSED",
+  "regime_vivid": "HOT",
+  "regime_emoji": "\ud83d\udd25",
   "regime_flags": [
     "STRUCTURALLY_TIGHT"
   ],
-  "note_short": "2026-12-17 \u00b7 SESI 79 \u00b7 Structural 92 \u00b7 OMIP 92 \u00b7 D -0",
-  "note_verbose_md": "**2026-12-17 \u2014 SESI Market Note**\n\n**What SESI is**\nSESI is a **0\u2013100 historical ranking**. Higher = rarer and more stressed compared to history.\n\n**1) Realized stress (spot)**\n- **SESI**: **79** (*elevated*).\n- **Structural context** (vs pre-2022): **92** (*very tight*).\n- **Regime label:** ELEVATED | STRUCTURALLY_TIGHT.\n\n**How to read (super simple)**\n- Percentile **79** means: compared to the **full history (expanding)** reference set, today is in the **top 79% most stressed** days.\n- SESI tells you what\u2019s happening **now** in spot.\n- SESI_structural tells you if the **background regime** is still tight vs pre-2022.\n\n\n**3) Expected stress (OMIP, forward 1\u20133M)**\n- OMIP 1\u20133M average is **137.3 \u20ac/MWh** (as of **2026-12-17**).\n- Expected stress percentile (vs pre-2022): **92** (*very high*).\n- Dislocation **D = Expected \u2212 Structural** = **-0** percentile points \u2192 **Aligned**.\n\n**Plain meaning**\nOMIP is what\u2019s priced for the next months. If expected is much lower than structural, the market is pricing normalization.\n\n\n**Important**\n- These are **descriptive** statistics. They do not imply a forecast or trading signal.\n",
-  "note_verbose_html": "<strong>2026-12-17 \u2014 SESI Market Note</strong><br><br><strong>What SESI is</strong><br>SESI is a <strong>0\u2013100 historical ranking</strong>. Higher = rarer and more stressed compared to history.<br><br><strong>1) Realized stress (spot)</strong><br>- <strong>SESI</strong>: <strong>79</strong> (*elevated*).<br>- <strong>Structural context</strong> (vs pre-2022): <strong>92</strong> (*very tight*).<br>- <strong>Regime label:</strong> ELEVATED | STRUCTURALLY_TIGHT.<br><br><strong>How to read (super simple)</strong><br>- Percentile <strong>79</strong> means: compared to the <strong>full history (expanding)</strong> reference set, today is in the <strong>top 79% most stressed</strong> days.<br>- SESI tells you what\u2019s happening <strong>now</strong> in spot.<br>- SESI_structural tells you if the <strong>background regime</strong> is still tight vs pre-2022.<br><br><br><strong>3) Expected stress (OMIP, forward 1\u20133M)</strong><br>- OMIP 1\u20133M average is <strong>137.3 \u20ac/MWh</strong> (as of <strong>2026-12-17</strong>).<br>- Expected stress percentile (vs pre-2022): <strong>92</strong> (*very high*).<br>- Dislocation <strong>D = Expected \u2212 Structural</strong> = <strong>-0</strong> percentile points \u2192 <strong>Aligned</strong>.<br><br><strong>Plain meaning</strong><br>OMIP is what\u2019s priced for the next months. If expected is much lower than structural, the market is pricing normalization.<br><br><br><strong>Important</strong><br>- These are <strong>descriptive</strong> statistics. They do not imply a forecast or trading signal.<br>",
+  "note_short": "2026-12-18 \u00b7 SESI 80 \u00b7 Structural 93 \u00b7 OMIP 92 \u00b7 D -1",
+  "note_verbose_md": "**2026-12-18 \u2014 SESI Market Note**\n\n**What SESI is**\nSESI is a **0\u2013100 historical ranking**. Higher = rarer and more stressed compared to history.\n\n**1) Realized stress (spot)**\n- **SESI**: **80** (*stressed*).\n- **Structural context** (vs pre-2022): **93** (*very tight*).\n- **Regime label:** STRESSED | STRUCTURALLY_TIGHT.\n\n**How to read (super simple)**\n- Percentile **80** means: compared to the **full history (expanding)** reference set, today is in the **top 80% most stressed** days.\n- SESI tells you what\u2019s happening **now** in spot.\n- SESI_structural tells you if the **background regime** is still tight vs pre-2022.\n\n\n**3) Expected stress (OMIP, forward 1\u20133M)**\n- OMIP 1\u20133M average is **129.7 \u20ac/MWh** (as of **2026-12-18**).\n- Expected stress percentile (vs pre-2022): **92** (*very high*).\n- Dislocation **D = Expected \u2212 Structural** = **-1** percentile points \u2192 **Aligned**.\n\n**Plain meaning**\nOMIP is what\u2019s priced for the next months. If expected is much lower than structural, the market is pricing normalization.\n\n\n**Important**\n- These are **descriptive** statistics. They do not imply a forecast or trading signal.\n",
+  "note_verbose_html": "<strong>2026-12-18 \u2014 SESI Market Note</strong><br><br><strong>What SESI is</strong><br>SESI is a <strong>0\u2013100 historical ranking</strong>. Higher = rarer and more stressed compared to history.<br><br><strong>1) Realized stress (spot)</strong><br>- <strong>SESI</strong>: <strong>80</strong> (*stressed*).<br>- <strong>Structural context</strong> (vs pre-2022): <strong>93</strong> (*very tight*).<br>- <strong>Regime label:</strong> STRESSED | STRUCTURALLY_TIGHT.<br><br><strong>How to read (super simple)</strong><br>- Percentile <strong>80</strong> means: compared to the <strong>full history (expanding)</strong> reference set, today is in the <strong>top 80% most stressed</strong> days.<br>- SESI tells you what\u2019s happening <strong>now</strong> in spot.<br>- SESI_structural tells you if the <strong>background regime</strong> is still tight vs pre-2022.<br><br><br><strong>3) Expected stress (OMIP, forward 1\u20133M)</strong><br>- OMIP 1\u20133M average is <strong>129.7 \u20ac/MWh</strong> (as of <strong>2026-12-18</strong>).<br>- Expected stress percentile (vs pre-2022): <strong>92</strong> (*very high*).<br>- Dislocation <strong>D = Expected \u2212 Structural</strong> = <strong>-1</strong> percentile points \u2192 <strong>Aligned</strong>.<br><br><strong>Plain meaning</strong><br>OMIP is what\u2019s priced for the next months. If expected is much lower than structural, the market is pricing normalization.<br><br><br><strong>Important</strong><br>- These are <strong>descriptive</strong> statistics. They do not imply a forecast or trading signal.<br>",
   "OMIP": {
-    "asof": "2026-12-17",
-    "omip_1_3m_avg": 137.35,
-    "omip_exp_pct_pre2022": 92.186,
+    "asof": "2026-12-18",
+    "omip_1_3m_avg": 129.73,
+    "omip_exp_pct_pre2022": 91.638,
     "omip_expected_bucket": "very high",
-    "dislocation_pct_pts": -0.266,
-    "dislocation_pct_self": 67.7,
+    "dislocation_pct_pts": -1.164,
+    "dislocation_pct_self": 62.0,
     "dislocation_label": "Aligned",
-    "decision_label": "ELEVATED",
+    "decision_label": "STRESSED",
     "regime_flags": [
       "STRUCTURALLY_TIGHT"
     ],
-    "omip_curve_slope_1v3": -56.77,
+    "omip_curve_slope_1v3": -50.81,
     "omip_curve_shape": "backwardation"
   },
   "change": {
     "d1": {
-      "vs_date": "2026-12-16",
-      "ref_value": 78.5,
-      "delta": 0.4
+      "vs_date": "2026-12-17",
+      "ref_value": 78.9,
+      "delta": 1.5
     },
     "d7": {
-      "vs_date": "2026-12-10",
-      "ref_value": 82.4,
-      "delta": -3.5
+      "vs_date": "2026-12-11",
+      "ref_value": 81.5,
+      "delta": -1.1
     }
   },
   "drivers": [
     {
       "feature": "G_long",
       "label": "Gas (TTF) structural",
-      "value": 8.311,
-      "z": 1.935,
-      "contribution": 43.287,
+      "value": 8.317,
+      "z": 1.936,
+      "contribution": 43.323,
       "direction": "raising",
-      "share": 0.769
+      "share": 0.794
     },
     {
       "feature": "P_long",
       "label": "Structural price level",
-      "value": 10.962,
-      "z": 2.821,
-      "contribution": -12.364,
+      "value": 9.154,
+      "z": 2.298,
+      "contribution": -10.074,
       "direction": "lowering",
-      "share": 0.22
-    },
-    {
-      "feature": "V",
-      "label": "Realized volatility",
-      "value": -0.798,
-      "z": -0.678,
-      "contribution": -0.599,
-      "direction": "lowering",
-      "share": 0.011
+      "share": 0.185
     },
     {
       "feature": "P_short",
       "label": "Short-term price signal",
-      "value": 0.151,
-      "z": 0.025,
-      "contribution": -0.034,
+      "value": -0.438,
+      "z": -0.479,
+      "contribution": 0.631,
+      "direction": "raising",
+      "share": 0.012
+    },
+    {
+      "feature": "V",
+      "label": "Realized volatility",
+      "value": -0.746,
+      "z": -0.637,
+      "contribution": -0.563,
       "direction": "lowering",
-      "share": 0.001
+      "share": 0.01
     }
   ],
   "meta": {
-    "generated_at": "2026-12-16T17:28:41+00:00",
-    "asof": "2026-12-17",
+    "generated_at": "2026-12-17T13:38:28+00:00",
+    "asof": "2026-12-18",
     "asof_age_days": -1,
     "status": "ok",
     "warnings": [],
@@ -95,40 +95,40 @@
       "omie_spot": {
         "label": "OMIE day-ahead price",
         "first": "2018-01-01",
-        "last": "2026-12-17",
-        "n_obs": 3269,
+        "last": "2026-12-18",
+        "n_obs": 3270,
         "gaps": [],
-        "last_date": "2026-12-17",
+        "last_date": "2026-12-18",
         "age_days": -1,
         "status": "ok"
       },
       "ttf_gas": {
         "label": "TTF gas futures (Yahoo)",
         "first": "2018-01-02",
-        "last": "2026-12-17",
-        "n_obs": 3268,
+        "last": "2026-12-18",
+        "n_obs": 3269,
         "gaps": [],
-        "last_date": "2026-12-17",
+        "last_date": "2026-12-18",
         "age_days": -1,
         "status": "ok"
       },
       "omip_futures": {
         "label": "OMIP monthly futures",
         "first": "2018-01-01",
-        "last": "2026-12-16",
-        "n_obs": 2342,
+        "last": "2026-12-17",
+        "n_obs": 2343,
         "gaps": [],
-        "last_date": "2026-12-16",
+        "last_date": "2026-12-17",
         "age_days": 0,
         "status": "ok"
       },
       "sesi_index": {
         "label": "SESI computed index",
         "first": "2019-01-29",
-        "last": "2026-12-17",
-        "n_obs": 2876,
+        "last": "2026-12-18",
+        "n_obs": 2877,
         "gaps": [],
-        "last_date": "2026-12-17",
+        "last_date": "2026-12-18",
         "age_days": -1,
         "status": "ok"
       }
